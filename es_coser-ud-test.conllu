@@ -3819,10 +3819,10 @@
 4	estar	estar	VERB	vmn0000	VerbForm=Inf	0	root	_	_
 5	casi	casi	ADV	rg	_	4	advmod	_	SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	10	punct	_	_
-7	aparte	aparte	ADV	vmm03s0	_	10	amod	_	MWE=aparte_de|MWEPOS=ADP
-8	de	de	ADP	sps00	_	7	fixed	_	_
+7	aparte	aparte	ADV	vmm03s0	_	4	advcl	_	MWE=aparte_de|MWEPOS=ADP
+8	de	de	ADP	sps00	_	10	case	_	_
 9	que	que	SCONJ	pr0cn000	_	10	mark	_	_
-10	hay	haber	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	advcl	_	_
+10	hay	haber	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	obl	_	_
 11	tanta	tanto	DET	di0fs0	Gender=Fem|Number=Plur|NumType=Card|PronType=Dem	12	det	_	_
 12	circulación	circulación	NOUN	ncfs000	Gender=Fem|Number=Sing	10	obj	_	_
 13	y	y	CCONJ	cc	_	15	cc	_	_
