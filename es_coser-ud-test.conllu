@@ -117,7 +117,7 @@
 # location = Córdoba: Cañete de las Torres
 # turn_time = 01:33:42.69-01:33:51.76
 1	Se	él	PRON	pc0cn000	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	3	expl:pass	_	_
-2	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+2	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	3	expl	_	_
 3	echa	echar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
 4	...	...	PUNCT	_	PunctType=Comm	5	punct	_	_
 5	vinagre	vinagre	NOUN	ncms000	Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No
@@ -279,7 +279,7 @@
 14	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
 15	pariente	pariente	NOUN	nccs000	Gender=Masc|Number=Sing	16	nsubj	_	_
 16	llegaba	llegar	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	7	parataxis	_	_
-17	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	18	obj	_	_
+17	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	18	expl	_	_
 18	daba	dar	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	16	ccomp	_	_
 19	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	reparandum	_	SpaceAfter=No
 20	,	,	PUNCT	fc	PunctType=Comm	19	punct	_	_
@@ -545,7 +545,7 @@
 2	otra	otro	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	3	det	_	_
 3	amiga	amigo	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obj	_	_
 4	mía	mío	DET	ap1fs0	Gender=Fem|Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	3	det	_	_
-5	que	que	PRON	pr0cn000	PronType=Rel	6	obj	_	_
+5	que	que	PRON	pr0cn000	PronType=Rel	6	nsubj	_	_
 6	tenía	tener	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	3	acl:relcl	_	_
 7	también	también	ADV	rg	_	6	advmod	_	_
 8	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
@@ -623,10 +623,10 @@
 3	oigo	oír	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	16	advcl	_	_
 4	tantas	tanto	DET	di0fp0	Gender=Fem|Number=Plur|NumType=Card|PronType=Dem	5	det	_	_
 5	personas	persona	NOUN	ncfp000	Gender=Fem|Number=Plur	3	obj	_	_
-6	que	que	PRON	pr0cn000	PronType=Rel	8	nsubj	_	_
-7	les	él	PRON	pc3cpd00	Case=Dat|Number=Plur|Person=3|PronType=Prs	8	obj	_	_
+6	que	que	PRON	pr0cn000	PronType=Rel	8	obl:arg	_	_
+7	les	él	PRON	pc3cpd00	Case=Dat|Number=Plur|Person=3|PronType=Prs	8	expl	_	_
 8	falta	faltar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	_
-9	trabajo	trabajo	NOUN	ncms000	Gender=Masc|Number=Sing	8	obj	_	SpaceAfter=No
+9	trabajo	trabajo	NOUN	ncms000	Gender=Masc|Number=Sing	8	nsubj	_	SpaceAfter=No
 10	,	,	PUNCT	fc	PunctType=Comm	3	punct	_	_
 11	oye	oír	INTJ	vmm02s0	_	16	discourse	_	SpaceAfter=No
 12	,	,	PUNCT	fc	PunctType=Comm	11	punct	_	_
@@ -916,10 +916,10 @@
 2	,	,	PUNCT	fc	PunctType=Comm	1	punct	_	_
 3	esto	este	PRON	pd0ns000	Number=Sing|PronType=Dem	6	nsubj	_	_
 4	aquí	aquí	ADV	rg	_	6	advmod	_	_
-5	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	6	obj	_	_
+5	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	6	obl:arg	_	_
 6	dicen	decir	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 7	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
-8	Molino	Molino	PROPN	np00000	_	6	obj	_	MWE=Molino_del_Viento|MWEPOS=PROPN
+8	Molino	Molino	PROPN	np00000	_	6	xcomp	_	MWE=Molino_del_Viento|MWEPOS=PROPN
 9-10	del	_	_	_	_	_	_	_	_
 9	de	de	ADP	spc00	_	11	case	_	_
 10	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
@@ -929,10 +929,10 @@
 14	yo	yo	PRON	pp1csn00	Case=Nom|Number=Sing|Person=1|PronType=Prs	16	nsubj	_	_
 15	me	yo	PRON	pc1cs000	Case=Acc|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs|Reflex=Yes	16	obl	_	_
 16	crié	criar	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	18	advcl	_	_
-17	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	18	obj	_	_
+17	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	18	obl:arg	_	_
 18	decían	decir	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	6	conj	_	_
 19	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	20	det	_	_
-20	Tierras	Tierras	PROPN	np00000	_	18	obj	_	MWE=Tierras_de_Mesa|MWEPOS=PROPN
+20	Tierras	Tierras	PROPN	np00000	_	18	xcomp	_	MWE=Tierras_de_Mesa|MWEPOS=PROPN
 21	de	de	ADP	spc00	_	22	case	_	_
 22	Mesa	Mesa	PROPN	np00000	_	20	flat	_	SpaceAfter=No
 23	.	.	PUNCT	fp	PunctType=Peri	6	punct	_	_
@@ -2501,7 +2501,7 @@
 49	escurrían	escurrir	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	41	conj	_	SpaceAfter=No
 50	,	,	PUNCT	fc	PunctType=Comm	53	punct	_	_
 51	se	él	PRON	pc0cn000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	53	expl:pass	_	_
-52	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	53	obj	_	_
+52	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	53	obl:arg	_	_
 53	ponía	poner	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	49	advcl	_	_
 54	peso	peso	NOUN	ncms000	Gender=Masc|Number=Sing	53	obj	_	_
 55	pa	para	ADP	sps00	_	57	mark	_	Ortho=para
@@ -3234,7 +3234,7 @@
 42	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	43	det	_	_
 43	patrón	patrón	NOUN	ncms000	Gender=Masc|Number=Sing	46	obl:arg	_	_
 44	no	no	ADV	rn	Polarity=Neg	46	advmod	_	_
-45	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	46	obj	_	_
+45	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	46	obl:arg	_	_
 46	daba	dar	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	38	conj	_	_
 47	gusto	gusto	NOUN	ncms000	Gender=Masc|Number=Sing	46	obj	_	SpaceAfter=No
 48	.	.	PUNCT	fp	PunctType=Peri	5	punct	_	_
@@ -3291,7 +3291,7 @@
 # turn_time = 02:10:13.820000-02:10:17.000000
 1	Sí	sí	INTJ	rg	_	6	discourse	_	_
 2	que	que	SCONJ	cs	_	6	mark	_	_
-3	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	6	obj	_	SpaceAfter=No
+3	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	6	obl:arg	_	SpaceAfter=No
 4	,	,	PUNCT	fc	PunctType=Comm	3	punct	_	_
 5	ellas	él	PRON	pp3fp000	Case=Acc,Nom|Gender=Fem|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	_
 6	llevaron	llevar	VERB	vmis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
@@ -3498,7 +3498,7 @@
 6	va	ir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	xcomp	_	_
 7	cogiendo	coger	VERB	vmg0000	VerbForm=Ger	6	xcomp	_	_
 8	y	y	CCONJ	cc	_	10	cc	_	_
-9	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	10	obj	_	_
+9	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	10	obl:arg	_	_
 10	llena	llenar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	conj	_	_
 11	todas	todo	DET	di0fp0	Gender=Fem|Number=Plur|PronType=Tot	12	det	_	_
 12	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	13	det	_	_
@@ -3819,10 +3819,10 @@
 4	estar	estar	VERB	vmn0000	VerbForm=Inf	0	root	_	_
 5	casi	casi	ADV	rg	_	4	advmod	_	SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	10	punct	_	_
-7	aparte	aparte	ADV	vmm03s0	_	4	advcl	_	MWE=aparte_de|MWEPOS=ADP
-8	de	de	ADP	sps00	_	10	case	_	_
-9	que	que	SCONJ	pr0cn000	_	10	mark	_	_
-10	hay	haber	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	obl	_	_
+7	aparte	aparte	ADV	rg	_	10	advmod	_	MWE=aparte_de|MWEPOS=ADP
+8	de	de	ADP	sps00	_	10	mark	_	_
+9	que	que	SCONJ	cs	_	10	mark	_	_
+10	hay	haber	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	advcl	_	_
 11	tanta	tanto	DET	di0fs0	Gender=Fem|Number=Plur|NumType=Card|PronType=Dem	12	det	_	_
 12	circulación	circulación	NOUN	ncfs000	Gender=Fem|Number=Sing	10	obj	_	_
 13	y	y	CCONJ	cc	_	15	cc	_	_
