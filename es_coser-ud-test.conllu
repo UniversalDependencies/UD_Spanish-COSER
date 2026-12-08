@@ -5463,12 +5463,12 @@
 # orig_turn_id = 3503-0062
 # location = Pontevedra: Galegos (Lalín)
 # turn_time = 01:38:34.51-01:38:40.00
-1	Y	y	CCONJ	cc	_	5	cc	_	_
-2	además	además	ADV	rg	_	5	advmod	_	MWE=además_del|MWEPOS=ADP
+1	Y	y	CCONJ	cc	_	10	cc	_	_
+2	además	además	ADV	rg	ExtPos=ADP	5	case	_	MWE=además_del|MWEPOS=ADP
 3-4	del	_	_	_	_	_	_	_	_
-3	de	de	ADP	spc00	_	5	case	_	_
+3	de	de	ADP	spc00	_	2	fixed	_	_
 4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
-5	cerdo	cerdo	NOUN	ncms000	Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
+5	cerdo	cerdo	NOUN	ncms000	Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
 6	,	,	PUNCT	fc	PunctType=Comm	5	punct	_	_
 7	eh	eh	INTJ	i	_	10	discourse:filler	_	SpaceAfter=No
 8	...	...	PUNCT	_	PunctType=Comm	7	punct	_	_
