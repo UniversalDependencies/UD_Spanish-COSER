@@ -44,8 +44,8 @@
     <feat name="Degree" value="Cmp" upos="ADJ,ADV">42</feat><!-- más, menos, mayor, meno -->
     <feat name="Degree" value="Dim" upos="ADJ,NOUN">11</feat><!-- espesito, cabritas, chiquitinas, mesillas, pastillica, patitas, pueblecito, ratito, tajaditas, traviesillos -->
     <feat name="Degree" value="Sup" upos="ADJ">1</feat><!-- máximo -->
-    <feat name="ExtPos" value="ADP" upos="ADP,NOUN">2</feat><!-- a, respecto -->
-    <feat name="ExtPos" value="ADV" upos="ADP,ADV,DET,NOUN,PRON">43</feat><!-- a, por, un, na, ahora, de, Aparte, Más, Tal, aun -->
+    <feat name="ExtPos" value="ADP" upos="ADP,ADV,NOUN">3</feat><!-- a, además, respecto -->
+    <feat name="ExtPos" value="ADV" upos="ADP,ADV,DET,NOUN,PRON">36</feat><!-- por, a, un, na, ahora, de, Aparte, Más, Tal, aun -->
     <feat name="ExtPos" value="CCONJ" upos="ADV,CCONJ">5</feat><!-- o, así -->
     <feat name="ExtPos" value="SCONJ" upos="ADJ,ADV,DET,PRON">7</feat><!-- Así, una, Asín, Na, igual -->
     <feat name="Gender" value="Fem" upos="ADJ,DET,NOUN,NUM,PRON,X">891</feat><!-- la, las, una, gente, casa, otra, cosas, esta, mucha, cosa -->
@@ -100,16 +100,16 @@
     <feat name="VerbForm" value="Part" upos="ADJ,AUX,VERB">76</feat><!-- dicho, hecho, trabajao, Enrazao, apretás, enterrao, puesto, sentao, sío, visto -->
   </feats>
   <!-- Statistics of universal dependency relations. -->
-  <deps unique="38">
+  <deps unique="39">
     <dep name="acl">6</dep>
     <dep name="acl:relcl">34</dep>
     <dep name="advcl">286</dep>
-    <dep name="advmod">654</dep>
+    <dep name="advmod">647</dep>
     <dep name="amod">88</dep>
     <dep name="appos">20</dep>
     <dep name="aux">40</dep>
     <dep name="aux:pass">44</dep>
-    <dep name="case">538</dep>
+    <dep name="case">544</dep>
     <dep name="cc">410</dep>
     <dep name="ccomp">61</dep>
     <dep name="compound">17</dep>
@@ -117,27 +117,28 @@
     <dep name="cop">120</dep>
     <dep name="csubj">8</dep>
     <dep name="dep">2</dep>
-    <dep name="det">741</dep>
+    <dep name="det">748</dep>
     <dep name="discourse">163</dep>
     <dep name="discourse:filler">26</dep>
+    <dep name="expl">3</dep>
     <dep name="expl:impers">5</dep>
     <dep name="expl:pass">51</dep>
     <dep name="expl:pv">84</dep>
-    <dep name="fixed">77</dep>
+    <dep name="fixed">64</dep>
     <dep name="flat">9</dep>
-    <dep name="mark">347</dep>
-    <dep name="nmod">125</dep>
-    <dep name="nsubj">347</dep>
+    <dep name="mark">348</dep>
+    <dep name="nmod">126</dep>
+    <dep name="nsubj">348</dep>
     <dep name="nsubj:outer">5</dep>
     <dep name="nsubj:pass">16</dep>
     <dep name="nummod">49</dep>
-    <dep name="obj">515</dep>
-    <dep name="obl">317</dep>
-    <dep name="obl:arg">94</dep>
+    <dep name="obj">502</dep>
+    <dep name="obl">322</dep>
+    <dep name="obl:arg">101</dep>
     <dep name="parataxis">38</dep>
     <dep name="punct">1615</dep>
     <dep name="reparandum">164</dep>
     <dep name="root">539</dep>
-    <dep name="xcomp">76</dep>
+    <dep name="xcomp">78</dep>
   </deps>
 </treebank>
