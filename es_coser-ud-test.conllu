@@ -309,9 +309,9 @@
 # orig_turn_id = 2206-0075
 # location = Huesca: Banastón (Aínsa-Sobrarbe)
 # turn_time = 01:40:41.14-01:40:58.688639
-1	de	de	ADP	sps00	_	0	root	_	_
-2	todo	todo	PRON	di0ms0	Gender=Masc|Number=Sing|PronType=Tot	1	fixed	_	SpaceAfter=No
-3	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	_
+1	de	de	ADP	sps00	_	2	case	_	_
+2	todo	todo	PRON	di0ms0	Gender=Masc|Number=Sing|PronType=Tot	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	_
 
 # sent_id = arag-536
 # text = Pero de ternera no, con, de cerdo.
@@ -7399,8 +7399,8 @@
 26	y	y	CCONJ	cc	_	28	cc	_	_
 27	lo	él	PRON	pc3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	28	obj	_	_
 28	dejaban	dejar	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	16	conj	_	_
-29	por	por	ADP	sps00	ExtPos=ADV	28	advmod	_	_
-30	ahí	ahí	ADV	rg	_	29	fixed	_	_
+29	por	por	ADP	sps00	_	30	case	_	_
+30	ahí	ahí	ADV	rg	_	28	obl	_	_
 31	meter	meter	VERB	vmn0000	VerbForm=Inf	28	advcl	_	_
 32	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	33	det	_	_
 33	palo	palo	NOUN	ncms000	Gender=Masc|Number=Sing	31	obj	_	SpaceAfter=No
@@ -7975,8 +7975,8 @@
 39	qué	qué	PRON	pt0cn000	PronType=Int	41	obj	_	_
 40	me	yo	PRON	pc1cs000	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	41	expl:pv	_	_
 41	traes	traer	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	30	parataxis	_	_
-42	de	de	ADP	spc00	ExtPos=ADV	41	advmod	_	MWE=de_nuevo|MWEPOS=ADV
-43	nuevo	nuevo	ADJ	aq0ms0	Gender=Masc|Number=Sing	42	fixed	_	SpaceAfter=No
+42	de	de	ADP	spc00	_	43	case	_	MWE=de_nuevo|MWEPOS=ADV
+43	nuevo	nuevo	ADJ	aq0ms0	Gender=Masc|Number=Sing	41	obl	_	SpaceAfter=No
 44	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	41	punct	_	SpaceAfter=No
 45	"	"	PUNCT	_	PunctSide=Fin|PunctType=Quot	41	punct	_	_
 
