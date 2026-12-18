@@ -5623,9 +5623,9 @@
 # turn_time = 01:15:55.00-01:15:59.04
 1	Se	él	PRON	pc0cn000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	2	expl:pass	_	_
 2	cogían	coger	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
-3	una	uno	PRON	di0fs0	ExtPos=ADV|Gender=Fem|Number=Sing|PronType=Ind	2	advmod	_	MWE=una_a_una|MWEPOS=ADV
-4	a	a	ADP	ncfs000	_	3	fixed	_	_
-5	una	uno	PRON	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	3	fixed	_	_
+3	una	uno	PRON	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	2	obl	_	MWE=una_a_una|MWEPOS=ADV
+4	a	a	ADP	ncfs000	_	5	case	_	_
+5	una	uno	PRON	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	3	nmod	_	_
 6	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	7	det	_	_
 7	aceitunas	aceituna	NOUN	ncfp000	Gender=Fem|Number=Plur	2	obj	_	SpaceAfter=No
 8	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	_
