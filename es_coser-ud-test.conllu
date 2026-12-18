@@ -803,8 +803,8 @@
 4	esta	este	DET	pd0fs000	Gender=Fem|Number=Sing|PronType=Dem	5	det	_	_
 5	pregunta	pregunta	NOUN	ncfs000	Gender=Fem|Number=Sing	9	nsubj	_	_
 6	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	_
-7	un	uno	DET	di0ms0	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	9	advmod	_	MWE=un_poco|MWEPOS=ADV
-8	poco	poco	ADV	pi0ms000	_	7	fixed	_	_
+7	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	MWE=un_poco|MWEPOS=ADV
+8	poco	poco	ADV	pi0ms000	_	9	advmod	_	_
 9	impertinente	impertinente	ADJ	aq0cs0	Number=Sing	0	root	_	SpaceAfter=No
 10	.	.	PUNCT	fp	PunctType=Peri	9	punct	_	_
 
@@ -1478,8 +1478,8 @@
 # turn_time = 02:04:11.12-02:04:28.00
 1	No	no	ADV	rn	Polarity=Neg	5	discourse	_	SpaceAfter=No
 2	...	...	PUNCT	_	PunctType=Comm	1	punct	_	_
-3	un	uno	DET	di0ms0	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	5	advmod	_	MWE=un_poco|MWEPOS=ADV
-4	poco	poco	ADV	pi0ms000	_	3	fixed	_	_
+3	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	MWE=un_poco|MWEPOS=ADV
+4	poco	poco	ADV	pi0ms000	_	5	advmod	_	_
 5	lejos	lejos	ADV	rg	_	0	root	_	SpaceAfter=No
 6	.	.	PUNCT	fp	PunctType=Peri	5	punct	_	_
 
@@ -6152,8 +6152,8 @@
 9	,	,	PUNCT	fc	PunctType=Comm	11	punct	_	_
 10	entonces	entonces	ADV	_	_	11	advmod	_	_
 11	quitaban	quitar	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	7	advcl	_	_
-12	un	uno	DET	di0ms0	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	14	advmod	_	MWE=un_poco|MWEPOS=ADV
-13	poco	poco	ADV	rg	_	12	fixed	_	_
+12	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	13	det	_	MWE=un_poco|MWEPOS=ADV
+13	poco	poco	ADV	rg	_	14	advmod	_	_
 14	leche	leche	NOUN	ncfs000	Gender=Fem|Number=Sing	11	nsubj	_	SpaceAfter=No
 15	,	,	PUNCT	fc	PunctType=Comm	17	punct	_	_
 16	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	17	obj	_	_
@@ -6538,8 +6538,8 @@
 9	se	él	PRON	pc0cn000	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	11	expl:pass	_	_
 10	le	él	PRON	pc3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	11	obj	_	_
 11	quita	quitar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-12	un	uno	DET	di0ms0	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	11	advmod	_	MWE=un_poco|MWEPOS=ADV
-13	poco	poco	PRON	pi0ms000	Gender=Masc|Number=Sing|NumType=Card|PronType=Ind	12	fixed	_	SpaceAfter=No
+12	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	13	det	_	MWE=un_poco|MWEPOS=ADV
+13	poco	poco	PRON	pi0ms000	Gender=Masc|Number=Sing|NumType=Card|PronType=Ind	11	obl	_	SpaceAfter=No
 14	,	,	PUNCT	fc	PunctType=Comm	16	punct	_	_
 15	todo	todo	DET	pi0ms000	Gender=Masc|Number=Sing|PronType=Tot	16	det	_	_
 16	lo	él	PRON	pc3cna00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	11	nsubj	_	_
@@ -6600,8 +6600,8 @@
 67	para	para	ADP	sps00	_	69	mark	_	_
 68	que	que	SCONJ	pr0cn000	_	69	mark	_	_
 69	penetre	penetrar	VERB	vmsp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	60	advcl	_	_
-70	un	uno	DET	di0ms0	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	73	advmod	_	MWE=un_poco|MWEPOS=ADV
-71	poco	poco	ADV	pi0ms000	_	70	fixed	_	_
+70	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	71	det	_	MWE=un_poco|MWEPOS=ADV
+71	poco	poco	ADV	pi0ms000	_	73	advmod	_	_
 72	más	más	ADV	rg	Degree=Cmp	73	advmod	_	_
 73	sal	sal	NOUN	ncfs000	Gender=Fem|Number=Sing	69	nsubj	_	SpaceAfter=No
 74	...	...	PUNCT	_	PunctType=Comm	69	punct	_	_
@@ -8534,8 +8534,8 @@
 4	te	tú	PRON	pc2cs000	Case=Acc|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs|Reflex=Yes	5	obl:arg	_	_
 5	expliques	expliquer	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	1	advcl	_	_
 6	aquí	aquí	ADV	rg	_	5	advmod	_	_
-7	un	uno	DET	di0ms0	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	5	advmod	_	MWE=un_poco|MWEPOS=ADV
-8	poco	poco	ADV	pi0ms000	_	7	fixed	_	SpaceAfter=No
+7	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	MWE=un_poco|MWEPOS=ADV
+8	poco	poco	ADV	pi0ms000	_	5	advmod	_	SpaceAfter=No
 9	,	,	PUNCT	fc	PunctType=Comm	10	punct	_	_
 10	ven	ir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	conj	_	_
 11	acá	acá	ADV	rg	_	10	advmod	_	SpaceAfter=No
