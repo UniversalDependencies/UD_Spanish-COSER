@@ -5228,9 +5228,9 @@
 9	instalamos	instalar	VERB	vmip1p0	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	3	conj	_	_
 10	aquí	aquí	ADV	rg	_	9	advmod	_	_
 11-12	del	_	_	_	_	_	_	_	_
-11	de	de	ADP	sps00	ExtPos=ADV	9	advmod	_	MWE=de_el_todo|MWEPOS=ADV
-12	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	fixed	_	_
-13	todo	todo	PRON	pi0ms000	Gender=Masc|Number=Sing|PronType=Tot	11	fixed	_	SpaceAfter=No
+11	de	de	ADP	sps00	_	13	case	_	MWE=de_el_todo|MWEPOS=ADV
+12	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	todo	todo	PRON	pi0ms000	Gender=Masc|Number=Sing|PronType=Tot	9	obl	_	SpaceAfter=No
 14	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	_
 
 # sent_id = extr-483
